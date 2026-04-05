@@ -1,0 +1,11 @@
+Energy Consumption Monitor
+===========================
+Numerical Methods Mini Project — Simpson's Rule
+
+SETUP (one time):
+  pip install numpy matplotlib
+
+RUN:
+  python main.py
+
+That's it! The entire app is in main.py.
